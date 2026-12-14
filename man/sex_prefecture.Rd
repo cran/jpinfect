@@ -5,7 +5,7 @@
 \alias{sex_prefecture}
 \title{Sex Prefecture Data}
 \format{
-A data frame with 64416 rows and 319 columns.
+A data frame with 64,464 rows and 319 columns.
 \describe{
 \item{prefecture}{Case numbers for prefecture}
 \item{year}{Case numbers for year}
